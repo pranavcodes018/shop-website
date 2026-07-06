@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ananthalakshmi Enterprises | Earthmoving &amp; Industrial Spare Parts, Ballari</title>
+<meta name="description" content="Ananthalakshmi Enterprises, Ballari — genuine spare parts for JCB, excavators, hydraulic systems, engine oils & industrial hardware. Serving Ballari since 2007.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy: #0F1E2C;
+    --navy-2: #16293A;
+    --navy-3: #1E3346;
+    --steel: #8A99A6;
+    --orange: #E4622C;
+    --orange-dim: #C24E1F;
+    --yellow: #F0B429;
+    --paper: #F4F1E8;
+    --paper-2: #EAE5D6;
+    --ink: #16212B;
+    --line: rgba(244,241,232,0.14);
+    --line-dark: rgba(22,33,43,0.12);
+  }
+
+  *{box-sizing:border-box; margin:0; padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter', sans-serif;
+    background:var(--paper);
+    color:var(--ink);
+    line-height:1.55;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%; display:block;}
+  a{color:inherit; text-decoration:none;}
+  ul{list-style:none;}
+  .mono{font-family:'IBM Plex Mono', monospace;}
+  h1,h2,h3,.display{
+    font-family:'Oswald', sans-serif;
+    text-transform:uppercase;
+    letter-spacing:0.02em;
+    font-weight:600;
+    line-height:1.08;
+  }
+  :focus-visible{outline:3px solid var(--yellow); outline-offset:3px;}
+  .wrap{max-width:1160px; margin:0 auto; padding:0 24px;}
+  @media (prefers-reduced-motion: reduce){
+    *{animation-duration:0.01ms !important; animation-iteration-count:1 !important; transition-duration:0.01ms !important; scroll-behavior:auto !important;}
+  }
+
+  /* ---------- NAV ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    background:var(--navy);
+    border-bottom:1px solid var(--line);
+  }
+  .navbar{
+    display:flex; align-items:center; justify-content:space-between;
+    padding:14px 24px;
+    max-width:1160px; margin:0 auto;
+    gap:16px;
+  }
+  .brand{display:flex; align-items:center; gap:12px;}
+  .brand-mark{
+    width:42px; height:42px; flex-shrink:0;
+    border:2px solid var(--orange);
+    display:flex; align-items:center; justify-content:center;
+    font-family:'Oswald',sans-serif; font-weight:700; color:var(--orange);
+    font-size:15px; letter-spacing:0.03em;
+    position:relative;
+    transform:rotate(0deg);
+  }
+  .brand-mark::before, .brand-mark::after{
+    content:""; position:absolute; width:6px; height:6px;
+    background:var(--orange); border-radius:50%;
+  }
+  .brand-mark::before{top:-3px; left:-3px;}
+  .brand-mark::after{bottom:-3px; right:-3px;}
+  .brand-name{color:var(--paper); font-family:'Oswald',sans-serif; font-size:16px; letter-spacing:0.03em; line-height:1.15;}
+  .brand-name small{display:block; font-family:'IBM Plex Mono',monospace; color:var(--steel); font-size:10.5px; letter-spacing:0.08em; text-transform:uppercase; margin-top:2px;}
+  .nav-cta{display:flex; gap:10px;}
+  .btn{
+    display:inline-flex; align-items:center; gap:8px;
+    padding:11px 18px;
+    font-family:'Oswald',sans-serif; font-size:13px; text-transform:uppercase; letter-spacing:0.06em;
+    border:1px solid transparent; cursor:pointer;
+    transition:transform 0.15s ease, background 0.15s ease, border-color 0.15s ease;
+    white-space:nowrap;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--orange); color:var(--paper);}
+  .btn-primary:hover{background:var(--orange-dim);}
+  .btn-outline{border-color:var(--steel); color:var(--paper);}
+  .btn-outline:hover{border-color:var(--paper);}
+  .btn-dark{border-color:var(--navy); color:var(--navy);}
+  .btn-dark:hover{background:var(--navy); color:var(--paper);}
+  .btn svg{width:16px; height:16px; flex-shrink:0;}
+  @media (max-width:640px){
+    .brand-name{font-size:13.5px;}
+    .nav-cta .btn-label{display:none;}
+    .btn{padding:11px 13px;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    background:var(--navy);
+    color:var(--paper);
+    padding:90px 24px 70px;
+    overflow:hidden;
+    background-image:
+      linear-gradient(var(--line) 1px, transparent 1px),
+      linear-gradient(90deg, var(--line) 1px, transparent 1px);
+    background-size:44px 44px;
+  }
+  .hero::after{
+    content:"";
+    position:absolute; inset:0;
+    background:radial-gradient(ellipse at 30% 20%, rgba(228,98,44,0.16), transparent 55%);
+    pointer-events:none;
+  }
+  .hero-inner{max-width:1160px; margin:0 auto; position:relative; z-index:2;}
+  .eyebrow{
+    display:inline-flex; align-items:center; gap:10px;
+    font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.12em; text-transform:uppercase;
+    color:var(--yellow); margin-bottom:20px;
+    border:1px solid rgba(240,180,41,0.35); padding:6px 12px;
+  }
+  .eyebrow::before{content:"●"; font-size:8px;}
+  .hero h1{font-size:clamp(34px, 6vw, 62px); max-width:820px;}
+  .hero h1 span{color:var(--orange);}
+  .hero p.lede{
+    margin-top:22px; max-width:560px; font-size:17px; color:var(--steel); font-weight:400;
+  }
+  .hero-ctas{display:flex; flex-wrap:wrap; gap:14px; margin-top:34px;}
+  .hero-ctas .btn{padding:15px 24px; font-size:14px;}
+
+  .schematic{
+    margin-top:64px; position:relative;
+    display:grid; grid-template-columns:repeat(5,1fr); gap:0;
+    border-top:1px solid var(--line);
+    padding-top:0;
+  }
+  .schematic-line{
+    position:absolute; top:0; left:0; right:0; height:1px;
+    display:flex; align-items:center; z-index:1;
+  }
+  .node{
+    position:relative; z-index:2;
+    display:flex; flex-direction:column; align-items:center; text-align:center;
+    padding:28px 8px 4px; gap:10px;
+  }
+  .node .icon-box{
+    width:56px; height:56px;
+    border:1px solid var(--line);
+    display:flex; align-items:center; justify-content:center;
+    background:var(--navy-2);
+    position:relative;
+  }
+  .node .icon-box::before{
+    content:""; position:absolute; top:-1px; left:50%; transform:translateX(-50%);
+    width:1px; height:20px; background:var(--steel); opacity:0.4;
+  }
+  .node svg{width:26px; height:26px; stroke:var(--orange); fill:none; stroke-width:1.6;}
+  .node-label{font-family:'IBM Plex Mono',monospace; font-size:10.5px; letter-spacing:0.06em; color:var(--steel); text-transform:uppercase;}
+  @media (max-width:820px){
+    .schematic{grid-template-columns:repeat(3,1fr);}
+    .node:nth-child(4), .node:nth-child(5)::before{}
+  }
+  @media (max-width:520px){
+    .schematic{grid-template-columns:repeat(2,1fr);}
+  }
+
+  /* ---------- SECTION HEADERS ---------- */
+  .section{padding:76px 24px;}
+  .section-dark{background:var(--navy); color:var(--paper);}
+  .tag-label{
+    font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.14em; text-transform:uppercase;
+    color:var(--orange); margin-bottom:14px; display:block;
+  }
+  .section h2{font-size:clamp(26px,4vw,38px); max-width:640px;}
+  .section-head{margin-bottom:46px;}
+  .section-dark .tag-label{color:var(--yellow);}
+
+  /* ---------- TRUST STRIP ---------- */
+  .trust-grid{
+    display:grid; grid-template-columns:repeat(4,1fr); gap:1px;
+    background:var(--line-dark);
+    border:1px solid var(--line-dark);
+    margin-top:10px;
+  }
+  .trust-item{background:var(--paper); padding:26px 22px;}
+  .trust-item .num{font-family:'IBM Plex Mono',monospace; color:var(--orange); font-size:13px; margin-bottom:10px; display:block;}
+  .trust-item p{font-size:14.5px; color:#3c4650;}
+  @media (max-width:820px){.trust-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:520px){.trust-grid{grid-template-columns:1fr;}}
+
+  /* ---------- CATALOG ---------- */
+  .cat-grid{display:grid; grid-template-columns:repeat(3,1fr); gap:1px; background:var(--line); border:1px solid var(--line);}
+  .cat-card{
+    background:var(--navy-2); padding:32px 26px; position:relative;
+    transition:background 0.2s ease;
+  }
+  .cat-card:hover{background:var(--navy-3);}
+  .cat-index{font-family:'IBM Plex Mono',monospace; font-size:11.5px; color:var(--orange); letter-spacing:0.08em; display:block; margin-bottom:18px;}
+  .cat-card .icon-box{
+    width:48px; height:48px; border:1px solid var(--line); display:flex; align-items:center; justify-content:center; margin-bottom:20px;
+  }
+  .cat-card svg{width:24px; height:24px; stroke:var(--yellow); fill:none; stroke-width:1.6;}
+  .cat-card h3{font-size:17px; margin-bottom:12px; color:var(--paper);}
+  .cat-card ul{font-size:14px; color:var(--steel); display:flex; flex-direction:column; gap:6px;}
+  .cat-card ul li::before{content:"— "; color:var(--orange);}
+  .cat-card .qbtn{
+    margin-top:22px; display:inline-flex; align-items:center; gap:6px;
+    font-family:'IBM Plex Mono',monospace; font-size:12px; letter-spacing:0.05em; text-transform:uppercase;
+    color:var(--yellow); border-bottom:1px solid rgba(240,180,41,0.4); padding-bottom:2px;
+  }
+  @media (max-width:820px){.cat-grid{grid-template-columns:repeat(2,1fr);}}
+  @media (max-width:560px){.cat-grid{grid-template-columns:1fr;}}
+
+  /* ---------- OILS ---------- */
+  .oils-panel{
+    background:var(--paper-2); border:1px solid var(--line-dark);
+    padding:38px; margin-top:10px;
+    display:grid; grid-template-columns:1.1fr 1fr; gap:40px;
+  }
+  .oils-panel h3{font-size:19px; margin-bottom:14px;}
+  .oils-panel p{color:#4a5560; font-size:14.5px;}
+  .chip-row{display:flex; flex-wrap:wrap; gap:10px; margin-top:22px;}
+  .chip{
+    font-family:'IBM Plex Mono',monospace; font-size:13px;
+    border:1px solid var(--navy); padding:8px 14px; color:var(--navy);
+    background:var(--paper);
+  }
+  .brand-note{
+    display:flex; align-items:center; gap:14px; background:var(--navy); color:var(--paper);
+    padding:22px; font-size:13.5px;
+  }
+  .brand-note svg{width:30px; height:30px; stroke:var(--orange); fill:none; stroke-width:1.5; flex-shrink:0;}
+  @media (max-width:780px){.oils-panel{grid-template-columns:1fr;}}
+
+  /* ---------- WHY / WHO ---------- */
+  .split{display:grid; grid-template-columns:1fr 1fr; gap:60px; align-items:start;}
+  .why-list li{
+    display:flex; gap:14px; padding:16px 0; border-bottom:1px solid var(--line);
+    font-size:14.5px; color:var(--steel);
+  }
+  .why-list li svg{width:18px; height:18px; stroke:var(--orange); fill:none; stroke-width:2; flex-shrink:0; margin-top:2px;}
+  .who-chips{display:flex; flex-wrap:wrap; gap:10px;}
+  .who-chip{
+    font-family:'IBM Plex Mono',monospace; font-size:12.5px; text-transform:uppercase; letter-spacing:0.04em;
+    border:1px solid var(--line); color:var(--paper); padding:10px 14px;
+  }
+  .who-note{margin-top:24px; font-size:14px; color:var(--steel); border-left:2px solid var(--orange); padding-left:16px;}
+  @media (max-width:820px){.split{grid-template-columns:1fr; gap:40px;}}
+
+  /* ---------- CONTACT ---------- */
+  .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:1px; background:var(--line-dark); border:1px solid var(--line-dark); margin-top:10px;}
+  .contact-info{background:var(--paper); padding:38px;}
+  .contact-info .row{display:flex; gap:14px; margin-bottom:22px;}
+  .contact-info svg{width:20px; height:20px; stroke:var(--orange); fill:none; stroke-width:1.6; flex-shrink:0; margin-top:2px;}
+  .contact-info .row h4{font-family:'Oswald',sans-serif; font-size:13px; text-transform:uppercase; letter-spacing:0.05em; margin-bottom:4px;}
+  .contact-info .row p{font-size:14.5px; color:#3c4650;}
+  .contact-info .cta-row{display:flex; gap:12px; margin-top:28px; flex-wrap:wrap;}
+  .map-box{background:#dcd7c8; min-height:320px;}
+  .map-box iframe{width:100%; height:100%; min-height:320px; border:0; filter:grayscale(0.15);}
+  @media (max-width:820px){.contact-grid{grid-template-columns:1fr;} .map-box{min-height:260px;}}
+
+  /* ---------- FOOTER ---------- */
+  footer{background:var(--navy); color:var(--steel); padding:34px 24px; border-top:1px solid var(--line);}
+  .footer-inner{max-width:1160px; margin:0 auto; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;}
+  .footer-inner p{font-size:12.5px; font-family:'IBM Plex Mono',monospace; letter-spacing:0.03em;}
+
+  /* ---------- WHATSAPP FLOAT ---------- */
+  .wa-float{
+    position:fixed; bottom:22px; right:22px; z-index:60;
+    width:58px; height:58px; border-radius:50%;
+    background:#25D366; display:flex; align-items:center; justify-content:center;
+    box-shadow:0 6px 18px rgba(0,0,0,0.28);
+    transition:transform 0.15s ease;
+  }
+  .wa-float:hover{transform:scale(1.06);}
+  .wa-float svg{width:28px; height:28px; fill:#fff;}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="navbar">
+    <div class="brand">
+      <div class="brand-mark">AE</div>
+      <div class="brand-name">ANANTHALAKSHMI<br>ENTERPRISES <small>Est. 2007 · Ballari</small></div>
+    </div>
+    <div class="nav-cta">
+      <a class="btn btn-outline" href="tel:+919448003547">
+        <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="btn-label">Call</span>
+      </a>
+      <a class="btn btn-primary" href="https://wa.me/919448003547?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20spare%20parts%20availability." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.51 2 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.55 3.7-8.24 8.26-8.24a8.2 8.2 0 0 1 5.84 2.42 8.18 8.18 0 0 1 2.42 5.83c0 4.55-3.71 8.23-8.26 8.23z"/></svg>
+        <span class="btn-label">WhatsApp</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="hero-inner">
+    <span class="eyebrow">Genuine parts · Since 2007 · Ballari</span>
+    <h1>Spare parts for<br><span>earthmoving &amp; industrial</span><br>equipment.</h1>
+    <p class="lede">Ananthalakshmi Enterprises supplies genuine, reliable spare parts for JCB, excavators, hydraulic systems and heavy machinery — trusted by contractors, workshops and mechanics across Ballari and the surrounding region.</p>
+    <div class="hero-ctas">
+      <a class="btn btn-primary" href="https://wa.me/919448003547?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20spare%20parts%20availability." target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.51 2 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.55 3.7-8.24 8.26-8.24a8.2 8.2 0 0 1 5.84 2.42 8.18 8.18 0 0 1 2.42 5.83c0 4.55-3.71 8.23-8.26 8.23z"/></svg>
+        Enquire on WhatsApp
+      </a>
+      <a class="btn btn-outline" href="#catalog">View Full Catalog</a>
+    </div>
+
+    <div class="schematic">
+      <div class="node">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+        <span class="node-label">Hydraulics</span>
+      </div>
+      <div class="node">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div>
+        <span class="node-label">Engine Parts</span>
+      </div>
+      <div class="node">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="1"/><path d="M9 3V1h6v2M7 9h10M7 15h10"/></svg></div>
+        <span class="node-label">Oils &amp; Grease</span>
+      </div>
+      <div class="node">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 20l6-14 4 10 3-6 3 10"/><circle cx="4" cy="20" r="1"/></svg></div>
+        <span class="node-label">Earthmoving</span>
+      </div>
+      <div class="node">
+        <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <span class="node-label">Hardware</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">Why Ananthalakshmi</span>
+      <h2>Nearly two decades of keeping Ballari's machines running.</h2>
+    </div>
+    <div class="trust-grid">
+      <div class="trust-item"><span class="num">01</span><p>Trusted local business serving Ballari and the surrounding region since 2007.</p></div>
+      <div class="trust-item"><span class="num">02</span><p>Genuine, reliable replacement parts — not low-grade substitutes.</p></div>
+      <div class="trust-item"><span class="num">03</span><p>Competitive, transparent pricing with no hidden costs.</p></div>
+      <div class="trust-item"><span class="num">04</span><p>Expert help identifying the exact part your machine needs.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark" id="catalog">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">Product Catalog</span>
+      <h2>What we supply</h2>
+    </div>
+    <div class="cat-grid">
+
+      <div class="cat-card">
+        <span class="cat-index">CAT.NO 01</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></div>
+        <h3>Hydraulic Systems</h3>
+        <ul>
+          <li>Hydraulic pumps &amp; components</li>
+          <li>Hydraulic hoses &amp; fittings</li>
+          <li>Hose pipes (all sizes)</li>
+          <li>Seal kits</li>
+        </ul>
+        <a class="qbtn" href="https://wa.me/919448003547?text=Hi%2C%20I%20need%20a%20quote%20for%20Hydraulic%20Systems%20parts." target="_blank" rel="noopener">Request Quote →</a>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-index">CAT.NO 02</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M3 12h4l2-6 4 12 2-6h6"/></svg></div>
+        <h3>Engine Spare Parts</h3>
+        <ul>
+          <li>Engine spare parts (all major brands)</li>
+          <li>Piston rods</li>
+          <li>Filters</li>
+        </ul>
+        <a class="qbtn" href="https://wa.me/919448003547?text=Hi%2C%20I%20need%20a%20quote%20for%20Engine%20Spare%20Parts." target="_blank" rel="noopener">Request Quote →</a>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-index">CAT.NO 03</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24"><path d="M4 20l6-14 4 10 3-6 3 10"/><circle cx="4" cy="20" r="1"/></svg></div>
+        <h3>Earthmoving &amp; Heavy Equipment</h3>
+        <ul>
+          <li>JCB spare parts</li>
+          <li>Excavator spare parts</li>
+          <li>Hitachi equipment parts</li>
+          <li>JCB buckets</li>
+          <li>King post carriage</li>
+        </ul>
+        <a class="qbtn" href="https://wa.me/919448003547?text=Hi%2C%20I%20need%20a%20quote%20for%20Earthmoving%20%2F%20Heavy%20Equipment%20parts." target="_blank" rel="noopener">Request Quote →</a>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-index">CAT.NO 04</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24"><rect x="7" y="3" width="10" height="18" rx="1"/><path d="M9 3V1h6v2M7 9h10M7 15h10"/></svg></div>
+        <h3>Oils &amp; Lubricants</h3>
+        <ul>
+          <li>Engine oils — multiple brands &amp; sizes</li>
+          <li>DEF oils</li>
+          <li>Grease</li>
+        </ul>
+        <a class="qbtn" href="https://wa.me/919448003547?text=Hi%2C%20I%20need%20a%20quote%20for%20Engine%20Oil%20%2F%20Lubricants." target="_blank" rel="noopener">Request Quote →</a>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-index">CAT.NO 05</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <h3>Hardware &amp; Fasteners</h3>
+        <ul>
+          <li>Bolts &amp; nuts</li>
+          <li>Bearings</li>
+          <li>Spanners</li>
+          <li>Industrial hardware</li>
+        </ul>
+        <a class="qbtn" href="https://wa.me/919448003547?text=Hi%2C%20I%20need%20a%20quote%20for%20Hardware%20%26%20Fasteners." target="_blank" rel="noopener">Request Quote →</a>
+      </div>
+
+      <div class="cat-card">
+        <span class="cat-index">CAT.NO 06</span>
+        <div class="icon-box"><svg viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="12" rx="1"/><path d="M7 7V5a2 2 0 0 1 2-2h6a2 2 0 0 1 2 2v2M3 13h18"/></svg></div>
+        <h3>Maintenance &amp; Sourcing</h3>
+        <ul>
+          <li>Heavy machinery maintenance components</li>
+          <li>Construction equipment spare parts</li>
+          <li>Part sourcing on request</li>
+        </ul>
+        <a class="qbtn" href="https://wa.me/919448003547?text=Hi%2C%20I%20need%20help%20sourcing%20a%20specific%20part." target="_blank" rel="noopener">Request Quote →</a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">Oils &amp; Lubricants</span>
+      <h2>Engine oil, stocked in every size you need.</h2>
+    </div>
+    <div class="oils-panel">
+      <div>
+        <h3>Available pack sizes</h3>
+        <p>We stock engine oil across multiple trusted brands, in the following pack sizes. Tell us your machine and brand preference and we'll confirm availability.</p>
+        <div class="chip-row">
+          <span class="chip">1 L</span>
+          <span class="chip">3 L</span>
+          <span class="chip">5 L</span>
+          <span class="chip">7.5 L</span>
+          <span class="chip">10 L</span>
+          <span class="chip">15 L</span>
+          <span class="chip">18 L</span>
+          <span class="chip">20 L</span>
+          <span class="chip">26 L</span>
+          <span class="chip">55 L</span>
+        </div>
+      </div>
+      <div class="brand-note">
+        <svg viewBox="0 0 24 24"><path d="M12 2l3 7h7l-5.5 4.5L18 21l-6-4-6 4 1.5-7.5L2 9h7z"/></svg>
+        <p>Multiple oil brands available in stock. Ask us on WhatsApp for current brand options and bulk pricing for 20L, 26L &amp; 55L drums.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section section-dark">
+  <div class="wrap">
+    <div class="split">
+      <div>
+        <span class="tag-label">Why Choose Us</span>
+        <h2 style="margin-bottom:26px;">Built on trust, not just transactions.</h2>
+        <ul class="why-list">
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Retail and bulk purchase options available</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Quick customer support and product sourcing</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Expert assistance identifying the right part for your machine</li>
+          <li><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg> Transparent pricing, every time</li>
+        </ul>
+      </div>
+      <div>
+        <span class="tag-label">Who We Serve</span>
+        <h2 style="margin-bottom:26px;">Our customers</h2>
+        <div class="who-chips">
+          <span class="who-chip">Construction Contractors</span>
+          <span class="who-chip">Earthmoving Equipment Owners</span>
+          <span class="who-chip">JCB &amp; Excavator Operators</span>
+          <span class="who-chip">Mining &amp; Infrastructure Businesses</span>
+          <span class="who-chip">Workshops &amp; Mechanics</span>
+          <span class="who-chip">Industrial Maintenance Teams</span>
+          <span class="who-chip">Individual Customers</span>
+          <span class="who-chip">Bulk Buyers</span>
+        </div>
+        <p class="who-note">We mainly serve retail customers, while also accommodating bulk and business orders based on requirement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="contact">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="tag-label">Visit / Contact</span>
+      <h2>Find us at MV Lorry Terminal</h2>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <h4>Address</h4>
+            <p>Shop No. 5, MV Lorry Terminal, 1st Lane,<br>Opposite Girnar Tours, Ballari – 583101, Karnataka</p>
+          </div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <div>
+            <h4>Call / WhatsApp</h4>
+            <p class="mono">+91 94480 03547</p>
+          </div>
+        </div>
+        <div class="row">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div>
+            <h4>Shop Hours</h4>
+            <p>Open all days · Call ahead for large / bulk orders</p>
+          </div>
+        </div>
+        <div class="cta-row">
+          <a class="btn btn-dark" href="tel:+919448003547">Call Now</a>
+          <a class="btn btn-primary" href="https://wa.me/919448003547?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20spare%20parts%20availability." target="_blank" rel="noopener">WhatsApp Us</a>
+        </div>
+      </div>
+      <div class="map-box">
+        <iframe src="https://www.google.com/maps?q=MV+Lorry+Terminal+Ballari+583101&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="Ananthalakshmi Enterprises location map"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <p>© 2026 ANANTHALAKSHMI ENTERPRISES · BALLARI, KARNATAKA</p>
+    <p>SERVING SINCE 2007</p>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/919448003547?text=Hi%2C%20I%27d%20like%20to%20enquire%20about%20spare%20parts%20availability." target="_blank" rel="noopener" aria-label="Chat on WhatsApp">
+  <svg viewBox="0 0 24 24"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.46 1.32 4.96L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.45 9.9-9.91C21.96 6.45 17.51 2 12.04 2zm0 18.15h-.01a8.23 8.23 0 0 1-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.22 8.22 0 0 1-1.26-4.38c0-4.55 3.7-8.24 8.26-8.24a8.2 8.2 0 0 1 5.84 2.42 8.18 8.18 0 0 1 2.42 5.83c0 4.55-3.71 8.23-8.26 8.23z"/></svg>
+</a>
+
+</body>
+</html>
